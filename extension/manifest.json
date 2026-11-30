@@ -2,7 +2,7 @@
 	"manifest_version": 3,
 	
 	"name": "Badger for Discord",
-	"description": "Show badges on Discord when “installed” as a progressive web app.",
+	"description": "Show badges on Discord when installed as a “progressive web app”.",
 	"version": "1.0",
 	
 	"icons": {
